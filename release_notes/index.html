@@ -1,0 +1,2333 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.peeringdb.com/release_notes/">
+      
+      
+      
+        <link rel="prev" href="../taskforce/dataownership/">
+      
+      
+        <link rel="next" href="../api_specs/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../img/favicon.ico">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Release Notes - PeeringDB Docs</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/peeringdb.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-14LRNCMV44"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-14LRNCMV44",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-14LRNCMV44",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  <link rel="alternate" type="application/rss+xml" title="PeeringDB Blog" href="https://docs.peeringdb.com/feed.xml">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="PeeringDB Docs" class="md-header__button md-logo" aria-label="PeeringDB Docs" data-md-component="logo">
+      
+  <img src="../img/pdb-logo-coloured.svg" alt="PeeringDB Docs">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PeeringDB Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Release Notes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="./.." class="md-tabs__link">
+        
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../gov/" class="md-tabs__link">
+        
+  
+  Governance
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../committee/admin/" class="md-tabs__link">
+          
+  
+  Committees & Task Forces
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="././" class="md-tabs__link">
+          
+  
+  Technical
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../howtos/" class="md-tabs__link">
+        
+  
+  HOWTOs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../faq/" class="md-tabs__link">
+        
+  
+  FAQs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../blogs/" class="md-tabs__link">
+        
+  
+  Blogs
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="PeeringDB Docs" class="md-nav__button md-logo" aria-label="PeeringDB Docs" data-md-component="logo">
+      
+  <img src="../img/pdb-logo-coloured.svg" alt="PeeringDB Docs">
+
+    </a>
+    PeeringDB Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  About
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Governance
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Committees & Task Forces
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Committees & Task Forces
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../committee/admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Admin Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../committee/operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operations Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../committee/outreach/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Outreach Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../committee/product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Product Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../taskforce/dataownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data Ownership Task Force
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Technical
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Technical
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Release Notes
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Release Notes
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#release-schedule" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release schedule
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2850" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.85.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2841" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.84.1
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2840" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.84.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2830" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.83.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2820" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.82.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2810" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.81.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2801" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.80.1
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2800" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.80.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2790" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.79.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2780" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.78.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2770" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.77.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2764" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.4
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2763" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.3
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2762" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.2
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2761" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.1
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2760" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2750" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.75.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#older-releases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Older releases
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api_specs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  API Specs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api_v3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  API v3 (draft)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ix-f-json-import-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  IX-F JSON
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oauth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OAuth
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../translation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Translations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/peeringdb/peeringdb/tree/master/docs" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Developer Documentation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../howtos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  HOWTOs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../blogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Blogs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#release-schedule" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release schedule
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2850" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.85.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2841" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.84.1
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2840" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.84.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2830" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.83.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2820" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.82.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2810" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.81.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2801" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.80.1
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2800" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.80.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2790" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.79.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2780" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.78.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2770" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.77.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2764" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.4
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2763" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.3
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2762" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.2
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2761" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.1
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2760" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.76.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-2750" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Release 2.75.0
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#older-releases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Older releases
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="release-notes-and-schedule">Release Notes and Schedule</h1>
+<p>The release notes list the GitHub issues and a summary of what has changed in PeeringDB software releases.</p>
+<h2 id="release-schedule">Release schedule</h2>
+<p>This schedule provides planned dates for PeeringDB’s future releases. We are sharing these dates to help PeeringDB users plan ahead. We also want to help volunteer developers know the date on which their code changes are needed for internal testing before release.</p>
+<p>We don't schedule a public beta period every month anymore. This change was based on user feedback that it is not necessary. Public beta periods will be schedule for specific changes that require public review. <a href="../blog/public_beta/">Read more</a>.</p>
+<p>We provide a rolling schedule. Dates can change, so if you have a question or request please contact us at: <a href="mailto:support@peeringdb.com">support@peeringdb.com</a>.</p>
+<p>Our releases are generally deployed at around 04:00 UTC.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Release number</strong></th>
+<th><strong>Internal testing</strong></th>
+<th><strong>Production release</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.86.0</td>
+<td>2027-01-23</td>
+<td>2027-01-20</td>
+</tr>
+<tr>
+<td>2.87.0</td>
+<td>2027-02-10</td>
+<td>2027-02-17</td>
+</tr>
+<tr>
+<td>2.88.0</td>
+<td>2027-03-10</td>
+<td>2027-03-17</td>
+</tr>
+<tr>
+<td>2.89.0</td>
+<td>2027-06-09</td>
+<td>2027-06-16</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2850">Release 2.85.0</h2>
+<p>Release Date: 18 Nov 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>Category</strong></th>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2036">#2036 Let users know if a valid hierarchical AS-SET name is used elsewhere in PeeringDB.</a></td>
+<td>If the hierarchical AS-SET name you enter is already in use for another network in PeeringDB, the editor lets you know where it's used.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2022">#2022 Enable OIDC RP-Initiated Logout (end_session_endpoint).</a></td>
+<td>django-oauth-toolkit's OIDC RP-Initiated Logout is now enabled.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2004">#2004 About page links should go to the same place.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2018">#2018 No longer accept emoji's in PeeringDB.</a></td>
+<td>Emoji characters aren't accepted in name fields any more.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2066">#2066 Linkedin link being rejected.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2068">#2068 Mobile Sponsorship Tier Confusion.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2071">#2071 ?since= can permanently miss IX-F import changes: updated is stamped before the transaction commits.</a></td>
+<td>Fixes documentation and shortens the window by moving the importer's post-save work (cleanup, notifications) outside the atomic block.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2072">#2072 Users with granular permission set for update rights on an exchange object are unable to request an ixf import.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2841">Release 2.84.1</h2>
+<p>Release Date: 6 Nov 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>Category</strong></th>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td>Security hardening</td>
+<td>Various security hardening improvements.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2840">Release 2.84.0</h2>
+<p>Release Date: 21 Oct 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>Category</strong></th>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="New" src="images/new.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1742">#1742 Add additional status values to operational attribute on <code>netixlan</code>.</a></td>
+<td>The existing <code>operational</code> attribute now supports for values: Provisioning, Operational, Non-Operational, and De-Provisioning.</td>
+</tr>
+<tr>
+<td><img alt="New" src="images/new.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1471">#1471 Enhancement: Add "Preferred PNI IPv6 MTU" to "net" records.</a></td>
+<td>Networks can now configure a preferred MTU.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2046">#2046 Discrepancy between web results and CSV download.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1717">#1717 Prevent IXPs from deleting last remaining prefix.</a></td>
+<td>Attempting to remove an exchange's last prefix warns the user that doing this will put the exchange in 'soft-delete'.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2055">#1055 OAuth token endpoint returns 500 for every HS256 app.</a></td>
+<td>No longer suppoprt new HS256 apps. Existing apps need to transition to RS256.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2057">#2057 ?since= sync misses RIR-driven deletions: netixlans are hard-deleted, and some network deletions don't advance "updated".</a></td>
+<td>Fixes problem with deletes for users who are syncing.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1065">#1065 2.83.0 uncaught 500s.</a></td>
+<td>Fixes some HTTP return codes.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td>Security hardening</td>
+<td>Various security hardening improvements.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2830">Release 2.83.0</h2>
+<p>Release Date: 23 Sep 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>Category</strong></th>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2002">#2002 Another search anomaly.</a></td>
+<td>Fixes a bug that served different results if queries had a trailing space.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1999">#1999 Ongoing address normalization.</a></td>
+<td>More address normalization.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1978">#1978 Add rtbh_community field to Network (net) object.</a></td>
+<td>Networks can now publish an rtbh_community.</td>
+</tr>
+<tr>
+<td><img alt="Improve" src="images/improve.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1981">#1981 More semantic information in te API docs.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2038">#2038 User-level (grainy) permissions are not reliably cleared when an org user's role changes (user &lt;-&gt; admin).</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2039">#2039 Org permission wipe filters can remove a user's permissions for other orgs whose ID shares a prefix.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2040">#2040 Better handling for some AS-SET names.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><img alt="Fix" src="images/fix.png" /></td>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2043">#2043 users seeing CSRF Failed errors, unable to edit netixlan entries.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2820">Release 2.82.0</h2>
+<p>Release Date: 19 Aug 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1973">#1973 Force networks to publish as-sets unambiguously.</a></td>
+<td>Introduced an intelligent AS-SET name editor and proactively fixed unambiguous set names while contacting owners of networks with ambiguously named sets.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2032">#2032 Fix CSRF and 403 handling issues.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2019">#2019 Not all logged in users see the map option in Advanced Search&gt; Facilities.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2017">#2017 Map pins should show facility name in Advanced Search in page map.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1991">#1991 Add OpenAPI spec validation to CI.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/pull/1976">#1976 Fix api count query.</a></td>
+<td>Improvement removes a wasted query.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1990">#1990 normalize Carrier.fac_count implementation.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/pull/1977">#1977 Optimization: Denormalize Carrier.fac_count to eliminate N+1 API query loops.</a></td>
+<td><code>Carrier.fac_count</code> now natively handled by the database schema like other objects.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1993">#1993 Dependency updates.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/139">peeringdb-py #139 Dependency updates.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2020">#2020 Improve resilience of search in ES pods.</a></td>
+<td>As title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2810">Release 2.81.0</h2>
+<p>Beta Announcement Date: 15 Jul 2026<br />
+Release Date: 22 Jul 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2005">#2005 IXF importer adding netixlan entries with no v4 or v6 address.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/2001">#2001 pdb_rir_status script removed live ASN.</a></td>
+<td>Fixes a bug that could remove valid networks.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1996">#1996 Javascript error cleanup.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1984">#1984 Name field allows trailing/consecutive whitespace, enabling duplicate-like entries (PEERINGDB-202606KL4081.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1972">#1972 peeringdb sync --fetch-private' {'available_voltage_services': ['Invalid value: No Power']}.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1971">#1971 Inaccurate Tooltip Text on Campus Edit Page.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/135">peeringdb-py #135 Race condition can caused missed records syncing incremental updates.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/92">peeringdb-py #92 with --fetch-private ixlan is not being cached.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2801">Release 2.80.1</h2>
+<p>Release Date: 24 Jun 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1992">#1992 In page map for advanced facility search is still broken.</a></td>
+<td>Fixes an API Keys to allow the in page map to show the distribution of facilities.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2800">Release 2.80.0</h2>
+<p>Beta Announcement Date: 17 Jun 2026<br />
+Release Date: 24 Jun 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1982">#1982 Searching for entities in Ireland yields entities from the UK as well.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1967">#1967 In page map for advanced facility search is broken.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1894">#1894 Drop postfixing as-set with @IIR.</a></td>
+<td>PeeringDB no longer supports @IRR suffixes for set names.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1943">#1943 Give users more granular control over what to accept from IX-F imports.</a></td>
+<td>Networks can limit what is accepted from IX-F imports.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1949">#1949 Export to file of the “IX-F Import Preview”.</a></td>
+<td>Exchanges can now preview changes their export would make before confirming.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1942">#1942 Remove networks faster when the RIR/NIR reclaims an ASN.</a></td>
+<td>We now remove networks from PeeringDB as soon as we learn that their ASN has been reclaimed.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1831">#1831 Create a feature flag for Auto-IX.</a></td>
+<td>Auto-IX can now be disabled by the AC when a network operator submits an IX form, instead of adding their network to an existing IX.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1948">#1948 Auto-close DeskPro ticket when pending ⟶ deleted status change happens.</a></td>
+<td>As title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2790">Release 2.79.0</h2>
+<p>Beta Announcement Date: 13 May 2026<br />
+Release Date: 20 May 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1392">#1392 Replace v1 search with v2 search in Release TBD.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1888">#1888 Allow minimum port speed of 50M?.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1928">#1928 API output format significantly differs from spec.</a></td>
+<td>Spec updated to reflect structure in endpoints.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1957">#1957 Unable to open OAuth Details page for OAuth id:671.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1899">#1899 "/data/enum/" JSON data is not being cached by browsers/javascript code .</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1832">#1832 Enhancement of the Auto-IX process.</a></td>
+<td>Auto-IX process now requires an IX-F feed with at least 3 different ASNs.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1897">#1897 IX-F can't actually update IXPFX and IPv6PFX.</a></td>
+<td>Speeds process for IXPs reassigning previously reused IP addresses.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1945">#1945 Duplicate user ⟶ organisation affiliation requests.</a></td>
+<td>Fixes a bug that duplicated support tickets.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1875">#1875 can't delete IXs with IX-F import logs and/or member data from cp.</a></td>
+<td>Superusers can now delete IXs that previously important via IX-F Member Data.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2780">Release 2.78.0</h2>
+<p>Beta Announcement Date: 22 April 2026<br />
+Release Date: 29 April 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1810">#1810 Allow disabling either passwords or TOTP for users with passkeys.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1825">#1825 Make "Copy API Query" Feature Available in Advanced Search.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1911">#1911 2FA backup codes are not retrivable.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1918">#1918 Double // cause multiple issues with integrations and peeringdb-py.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1881">#1881 Allow 'docker compose' in addition to 'docker-compose'.</a></td>
+<td>Removes the 'version' in docker-compose.yml and ensures the services restart unless they are stopped, improving upgrades.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/91">peeringdb-py #91 Investigate odd missing relationships during initial syncs.</a></td>
+<td>Fixes bug with syncs.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2770">Release 2.77.0</h2>
+<p>Beta Announcement Date: 11 March 2026<br />
+Release Date: 18 March 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1920">#1920 Search not showing current results.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1805">#1805 SLIs for PeeringDB load time.</a></td>
+<td>Add measures for user experience of www.peeringdb.com.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1437">#1437 Investigate performance tuning opportunities.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1884">#1884 Adding manholes as facilities.</a></td>
+<td>Facilities can now indicate when they do not provide power.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1873">#1873 ASN Comparison - allow users to paste in a comma separated list of ASNs to check.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1872">#1872 ASN Comparison - intermittent failure.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1912">#1912 Logging in with a 2FA backup code still require a U2F tap (making them useless).</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1874">#1874 Populate Port Location using information from the IX-F import.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1878">#1878 Errors and warnings with api-schema.</a></td>
+<td>Fix schema to avoid errors.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/128">peeringdb-py #128 django-countries dependency missing.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/129">peeringdb-py #129 auto_pdb_load_data.sh fails with MySQL Error Data too long for column 'logo'.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1918">#1918 Double // cause multiple issues with integrations and peeringdb-py.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/134">peeringdb-py #134 peeringdb.client.Client constructor type is too strict.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/91">peeringdb-py #91 Investigate odd missing relationships during initial syncs.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1891">#1891 Broken AS-SET checking.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1886">#1886 Drop down button incorrectly placed out of page.</a></td>
+<td>Fixes bug as per title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1877">#1877 Auto undelete network.</a></td>
+<td>Automatically undelete networks when an ASN is reassigned and passes the normal checks. This was previously done manually.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/128">peeringdb-py #128 django-countries dependency missing.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/129">peeringdb-py #129 auto_pdb_load_data.sh fails with MySQL Error Data too long for column 'logo'.</a></td>
+<td>As title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2764">Release 2.76.4</h2>
+<p>Release Date: 2 March 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/pull/1916">#1916 remove empty return-path header.</a></td>
+<td>Removed the erroneous <code>Return-Path: &lt;&gt;</code> header from outbound emails.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2763">Release 2.76.3</h2>
+<p>Release Date: 28 February 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/pull/1910">#1910 OAuth broken with (at least) U2F 2FA keys.</a></td>
+<td>As title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2762">Release 2.76.2</h2>
+<p>Release Date: 26 February 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/pull/1909">#1909 skip healthcheck for web page ratelimiting.</a></td>
+<td>As title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2761">Release 2.76.1</h2>
+<p>Release Date: 26 February 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/pull/1905">#1905 Support 202601 Fixes.</a></td>
+<td>Fix issue where redis unavailable during negative cache checks could lead to cascading failures.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2760">Release 2.76.0</h2>
+<p>Beta Announcement Date: 18 February 2026<br />
+Release Date: 25 February 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1849">#1849 Add rate limiting for unauthenticated web pages queries.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1846">#1846 Page load time dramatically goes up when limiting queries.</a></td>
+<td>Improves page load time for complex queries.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1844">#1844 Exclude AC members from rate limiting.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1814">#1814 Improve Passkey or Security Key login flow.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1889">#1889 Security key setup fails on some conditions.</a></td>
+<td>Fixes a bug where adding a security key before TOTP failed.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1830">#1830 Remove "Require users in your organization to enable 2FA." radio button from Org &gt; Users tab.</a></td>
+<td>Clean up web UI now MFA is mandatory.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1855">#1855 No way to check if an API key has been created read-only or not.</a></td>
+<td>Make API Key  permissions visible.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1870">#1870 Ctl/local/setup.sh: input data doesn't fit schema limits.</a></td>
+<td>Fixes bug that stopped installation of self-hosted instances.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb-py/issues/133">peeringdb-py #133 Field Mismatch Between Cache and Official API.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1876">#1876 UI Inconsistency in Filter Selection (ASN Connectivity Search).</a></td>
+<td>Web UI improvements for ASN Conectivity searches.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1862">#1862 Cannot upload .png logo.</a></td>
+<td>Fixes a bug for logos.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1834">#1834 Reverse action order for export interstitial and add color to button.</a></td>
+<td>Improve web UI grammar for action buttons.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1838">#1838 Affiliation requires ASN, but text on page suggests it isn't required.</a></td>
+<td>Fixes text to align with policy.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1779">#1779 New web UI is missing "Port Location" field under "Public Peering Exchange Points".</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1871">#1871 facmerge tool broken as of release 2.68.0.</a></td>
+<td>Fixes the facmerge tool.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1499">#1499 Stop Ticket Opening Post Object Creation (anti-automat).</a></td>
+<td>As title.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-2750">Release 2.75.0</h2>
+<p>Beta Announcement Date: 22 January 2026<br />
+Release Date: 28 January 2026</p>
+<table>
+<thead>
+<tr>
+<th><strong>GitHub issue</strong></th>
+<th><strong>Summary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1822">#1822 Integration Testing with Live Elasticsearch.</a></td>
+<td>Improvements to testing for search.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1850">#1850 Search for network name doesn't work if it contains only digits.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1833">#1833 Search for ix in Vietnam gives bad results #1833.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1787">#1787 Search fails to identify ALL IX's in fast search option.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1852">#1852 Network creation only tests primary e-mail address against IRR records (Issue #1852).</a></td>
+<td>Adds checks against all addresses when creating a new network.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1821">#1821 Remove default country setting from "Add Exchange" form.</a></td>
+<td>As title, used to default to USA.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1605">#1605 Unable to save Organization API key permissions for Carrier objects.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1845">#1845 Undeleting a network when the parent org is still deleted results in unhelpful 500 error message.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1847">#1847 Carrier is missing numbers in overview if there is none.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1640">#1640 Add carrier_count to fac object.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1821">#1821 Remove default country setting from "Add Exchange" form.</a></td>
+<td>As title.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/peeringdb/peeringdb/issues/1851">#1851 tutorial webserver is broken.</a></td>
+<td>Fixes for remaining tutorial server issues.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="older-releases">Older releases</h2>
+<ul>
+<li><a href="/release_notes/release_notes_2025/">2025 Release Notes</a></li>
+<li><a href="/release_notes/release_notes_2024/">2024 Release Notes</a></li>
+<li><a href="/release_notes/release_notes_2023/">2023 Release Notes</a></li>
+<li><a href="/release_notes/release_notes_2022/">2022 Release Notes</a></li>
+<li><a href="/release_notes/release_notes_2021/">2021 Release Notes</a></li>
+<li><a href="/release_notes/release_notes_2020/">2020 Release Notes</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.facebook.com/peeringdb" target="_blank" rel="noopener" title="www.facebook.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256c0 120 82.7 220.8 194.2 248.5V334.2h-52.8V256h52.8v-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287v175.9C413.8 494.8 512 386.9 512 256"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/peeringdb/peeringdb/issues" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/company/peeringdb" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://twitter.com/PeeringDB" target="_blank" rel="noopener" title="twitter.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.youtube.com/channel/UCOrYWUg-dbL9UTFV_Lry6Wg" target="_blank" rel="noopener" title="www.youtube.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://docs.peeringdb.com/feed.xml" target="_blank" rel="noopener" title="PeeringDB Blog RSS feed" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M64 32C28.7 32 0 60.7 0 96v320c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64zm32 104c0-13.3 10.7-24 24-24 137 0 248 111 248 248 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-110.5-89.5-200-200-200-13.3 0-24-10.7-24-24m0 96c0-13.3 10.7-24 24-24 83.9 0 152 68.1 152 152 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-57.4-46.6-104-104-104-13.3 0-24-10.7-24-24m0 120a32 32 0 1 1 64 0 32 32 0 1 1-64 0"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.tabs","navigation.top","search.highlight","content.code.copy"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+    
+  </body>
+</html>

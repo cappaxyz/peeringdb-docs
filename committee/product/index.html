@@ -1,0 +1,1926 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.peeringdb.com/committee/product/">
+      
+      
+      
+        <link rel="prev" href="../outreach/">
+      
+      
+        <link rel="next" href="../../taskforce/dataownership/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Product Committee - PeeringDB Docs</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/peeringdb.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-14LRNCMV44"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-14LRNCMV44",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-14LRNCMV44",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  <link rel="alternate" type="application/rss+xml" title="PeeringDB Blog" href="https://docs.peeringdb.com/feed.xml">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="PeeringDB Docs" class="md-header__button md-logo" aria-label="PeeringDB Docs" data-md-component="logo">
+      
+  <img src="../../img/pdb-logo-coloured.svg" alt="PeeringDB Docs">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PeeringDB Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Product Committee
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../gov/" class="md-tabs__link">
+        
+  
+  Governance
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../admin/" class="md-tabs__link">
+          
+  
+  Committees & Task Forces
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../release_notes/" class="md-tabs__link">
+          
+  
+  Technical
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../howtos/" class="md-tabs__link">
+        
+  
+  HOWTOs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../faq/" class="md-tabs__link">
+        
+  
+  FAQs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../blogs/" class="md-tabs__link">
+        
+  
+  Blogs
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="PeeringDB Docs" class="md-nav__button md-logo" aria-label="PeeringDB Docs" data-md-component="logo">
+      
+  <img src="../../img/pdb-logo-coloured.svg" alt="PeeringDB Docs">
+
+    </a>
+    PeeringDB Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  About
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Governance
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Committees & Task Forces
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Committees & Task Forces
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Admin Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operations Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../outreach/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Outreach Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Product Committee
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Product Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#peeringdb-product-committee-charter" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        PeeringDB Product Committee Charter
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="PeeringDB Product Committee Charter">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#out-of-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Out of scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deliverables" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Deliverables
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#collaboration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Collaboration
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#participation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Participation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Communication
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#decision-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Decision policy
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dispute-resolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dispute resolution
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#committee-chair-and-vice-chair" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Committee Chair and Vice Chair
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decision-making-process-and-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Decision making process and workflow
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meeting-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Meeting notes
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Meeting notes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2025
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2024" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2024
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2023
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2022" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2022
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2021" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2021
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2020
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2019" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2019
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2018" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2018
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2017" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2017
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#members" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Members
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#board-liaison" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Board Liaison
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../taskforce/dataownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data Ownership Task Force
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Technical
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Technical
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release_notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Release Notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api_specs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  API Specs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api_v3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  API v3 (draft)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ix-f-json-import-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  IX-F JSON
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oauth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OAuth
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../translation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Translations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/peeringdb/peeringdb/tree/master/docs" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Developer Documentation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../howtos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  HOWTOs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Blogs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#peeringdb-product-committee-charter" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        PeeringDB Product Committee Charter
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="PeeringDB Product Committee Charter">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#out-of-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Out of scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deliverables" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Deliverables
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#collaboration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Collaboration
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#participation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Participation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Communication
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#decision-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Decision policy
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dispute-resolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dispute resolution
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#committee-chair-and-vice-chair" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Committee Chair and Vice Chair
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decision-making-process-and-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Decision making process and workflow
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meeting-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Meeting notes
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Meeting notes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2025
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2024" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2024
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2023
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2022" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2022
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2021" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2021
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2020
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2019" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2019
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2018" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2018
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2017" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2017
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#members" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Members
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#board-liaison" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Board Liaison
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="peeringdb-product-committee">PeeringDB Product Committee</h1>
+<ul>
+<li>Purpose is to study and recommend feature needs.</li>
+<li>Interested in volunteering? Contact <a href="mailto:productcom@lists.peeringdb.com">productcom@lists.peeringdb.com</a>.</li>
+</ul>
+<h2 id="peeringdb-product-committee-charter">PeeringDB Product Committee Charter</h2>
+<p><strong><em>Approved by Board July 7th, 2017</em></strong></p>
+<h4 id="scope">Scope</h4>
+<p>The PeeringDB Product Committee (PC) is charged with steering the future product development and running the market outreach efforts to continuously improve the value that PeeringDB delivers to the networks registered with PeeringDB, and the broader community.</p>
+<h4 id="out-of-scope">Out of scope</h4>
+<ul>
+<li>The PC does not drive PeeringDB improvements related to the administrative interfaces &amp; functions used by the PeeringDB Admin Committee.</li>
+<li>The PC does not consider PeeringDB improvements related to the server, storage, hosting or network infrastructure.</li>
+</ul>
+<h4 id="deliverables">Deliverables</h4>
+<ul>
+<li>Gather inputs from stakeholders regarding the evolution of PeeringDB in terms of product features and overall long term objectives.</li>
+<li>Formulate the long term objectives and validate them with the PeeringDB Board and the members of the PeeringDB Governance mailing list.</li>
+<li>Document and maintain workflow process to handle requests and issues.</li>
+<li>Maintain the product roadmap and feature request backlog and makes them publicly accessible.</li>
+<li>Create and maintain PeeringDB product documentation and presentation materials.</li>
+<li>Develop market outreach and evangelization to increase the uptake of PeeringDB use and improve data quality.</li>
+<li>Propose new features or enhancements based on the long term objectives and validates significant product evolutions with key stakeholders.</li>
+</ul>
+<h4 id="collaboration">Collaboration</h4>
+<p>The PC shall work with other PeeringDB committees to ensure an equitable division of development resources in recognition of the volunteer efforts that are ensuring the daily operations.</p>
+<h4 id="participation">Participation</h4>
+<p>The PeeringDB Product Committee members serve a 2 years renewable term, potential volunteers may submit their candidacy to the PeeringDB Board. The product committee will select their own Chair and Vice Chair by simple majority vote. The Board may add or remove members at any time it deems necessary.</p>
+<h4 id="communication">Communication</h4>
+<ul>
+<li>Questions and suggestions for the Product Committee can be sent to <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#99;&#111;&#109;&#64;&#108;&#105;&#115;&#116;&#115;&#46;&#112;&#101;&#101;&#114;&#105;&#110;&#103;&#100;&#98;&#46;&#99;&#111;&#109;">&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#99;&#111;&#109;&#64;&#108;&#105;&#115;&#116;&#115;&#46;&#112;&#101;&#101;&#114;&#105;&#110;&#103;&#100;&#98;&#46;&#99;&#111;&#109;</a></li>
+<li>The committee will use a range of mechanisms for communication and community input gathering efforts, including the PeeringDB Governance Mailinglist <a href="http://lists.peeringdb.com/cgi-bin/mailman/listinfo/pdb-gov">pdb-gov@lists.peeringdb.com</a></li>
+<li>Decisions, including their rationale, will be documented in <a href="https://github.com/peeringdb/peeringdb/issues">GitHub issues</a></li>
+<li>All issues and the product roadmap and feature backlog can be found at in <a href="https://github.com/peeringdb/peeringdb/issues">GitHub issues</a></li>
+</ul>
+<h4 id="decision-policy">Decision policy</h4>
+<p>Product Committee members will decide by simple majority vote on contested issues called by the Product Committee Chair.</p>
+<p><strong><em>PeeringDB Common Committee Charter Provisions:</em></strong></p>
+<h4 id="dispute-resolution">Dispute resolution</h4>
+<p>If the committee handles an issue in a manner in which a user believes that their view has not been adequately considered, their first action should be to raise the concern with the Committee Chair for further consideration. If the dispute is between the user and the Committee Chair then the issue may alternatively be raised with the Committee Vice Chair. If the dispute cannot be resolved the matter may be brought forward to the PeeringDB Board.  The decision by the PeeringDB Board shall be final.</p>
+<h4 id="committee-chair-and-vice-chair">Committee Chair and Vice Chair</h4>
+<p>The committee elects their Chair and Vice Chair from among their members, subject to PeeringDB Board approval.  The Chair and Vice Chair work as a team and distribute the workload between themselves as they deem appropriate. Decisions should be unanimous, however the final decision on any matter is with the Chair. In case the Chair becomes unavailable, the Vice Chair may assume the position of Acting Chair. If the Chair or Vice Chair become permanently unavailable, replacement(s) are elected from the remaining committee members, subject to PeeringDB Board approval.</p>
+<h2 id="decision-making-process-and-workflow">Decision making process and workflow</h2>
+<p>Product Committee members are responsible for driving the development of PeeringDB. To do this, GitHub issues are used to track proposed and in progress work. Product Committee members play two roles in driving forward work:</p>
+<p>1) As a shepherd - responsible for driving consensus for a given issue<br />
+2) As a stakeholder - voting on a consensus that has been reached</p>
+<p>Each Product Committee member will choose issues to shepherd to a decision. They will indicate responsibility for this task by assigning the issue to themselves and placing it in the Decide queue.</p>
+<p>To decide whether we act on a given issue that has been reported, a stakeholder group will be formed. This group will consist of Product Committee members, who are responsible for representing the users of PeeringDB. A stakeholder group on a given issue must consist of at least three Product Committee members, including the shepherding member.</p>
+<p>Any Product Committee member can be a stakeholder in the decision on an issue. They become a stakeholder on a given issue by either commenting on the issue on GitHub or participating in discussion of the issue on the Product Committee Mailing list. It is up to the shepherding member to help reach a <strong>unanimous consensus</strong> within the stakeholder group on what should be done with the issue - including <strong>not</strong> acting on it. If and only if there are opposing views on how to proceed, and unanimous consensus cannot be reached by the stakeholder committee members, decisions fall to the entire Product Committee (see below).</p>
+<p>The final proposal of how to resolve each issue, along with votes from stakeholders must be documented in the GitHub issue to be considered to have reached consensus. Product Committee members must document any offline discussion in the GitHub issue to ensure transparency of the discussion process.</p>
+<p>Issues in the Decide queue are regularly reviewed by the Product Committee to make sure the most impactful issues are being moved along to resolution. All issues in the Decide queue will be reviewed in the monthly Product Committee call to ensure stakeholders have reached consensus and to give members who have not participated in the issue an opportunity to participate.</p>
+<p>After an issue with consensus has been reviewed, Product Committee members who disagree with the proposal have five days after the monthly Product Committee call to vote against the proposed solution, otherwise the issue will move to the backlog.</p>
+<p>For any issues where consensus cannot be reached, an issue may move forward only if a quorum of 50% or more of the Product Committee has no more than 25% of the quorum in opposition to the issue.</p>
+<h2 id="meeting-notes">Meeting notes</h2>
+<h4 id="2026">2026</h4>
+<ul>
+<li><a href="notes/2026-12-03_Product_Committee_Notes.pdf">December 3rd, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-11-05_Product_Committee_Notes.pdf">November 5th, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-10-01_Product_Committee_Notes.pdf">October 1st, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-09-03_Product_Committee_Notes.pdf">September 3rd, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-08-06_Product_Committee_Notes.pdf">August 6th, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-07-02_Product_Committee_Notes.pdf">July 2nd, 2026: Meeting Notes</a></li>
+<li>June 4th, 2026: Deferred Meeting</li>
+<li><a href="notes/2026-05-07_Product_Committee_Notes.pdf">May 7th, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-04-02_Product_Committee_Notes.pdf">April 2nd, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-03-05_Product_Committee_Notes.pdf">March 5th, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-02-05_Product_Committee_Notes.pdf">February 5th, 2026: Meeting Notes</a></li>
+<li><a href="notes/2026-01-15_Product_Committee_Notes.pdf">January 15th, 2026: Meeting Notes</a></li>
+</ul>
+<h4 id="2025">2025</h4>
+<ul>
+<li><a href="notes/2025-12-04_Product_Committee_Notes.pdf">December 4th, 2025: Deferred Meeting Agenda</a></li>
+<li><a href="notes/2025-11-06_Product_Committee_Notes.pdf">November 6th, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-10-02_Product_Committee_Notes.pdf">October 2nd, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-09-04_Product_Committee_Notes.pdf">September 4th, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-08-07_Product_Committee_Notes.pdf">August 7th, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-07-03_Product_Committee_Notes.pdf">July 3rd, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-06-05_Product_Committee_Notes.pdf">June 5th, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-05-01_Product_Committee_Notes.pdf">May 1st, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-04-03_Product_Committee_Notes.pdf">April 3rd, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-03-06_Product_Committee_Notes.pdf">March 6th, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-02-06_Product_Committee_Notes.pdf">February 6th, 2025: Meeting Notes</a></li>
+<li><a href="notes/2025-01-02_Product_Committee_Notes.pdf">January 2nd, 2025: Meeting Notes</a></li>
+</ul>
+<h4 id="2024">2024</h4>
+<ul>
+<li><a href="notes/2024-12-05_Product_Committee_Notes.pdf">December 5th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-11-07_Product_Committee_Notes.pdf">November 7th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-10-03_Product_Committee_Notes.pdf">October 3rd, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-09-05_Product_Committee_Notes.pdf">September 5th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-08-01_Product_Committee_Notes.pdf">August 1st, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-07-11_Product_Committee_Notes.pdf">July 11th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-06-06_Product_Committee_Notes.pdf">June 6th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-05-02_Product_Committee_Notes.pdf">May 2nd, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-04-04_Product_Committee_Notes.pdf">April 4th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-03-14_Product_Committee_Notes.pdf">March 14th, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-02-01_Product_Committee_Notes.pdf">February 1st, 2024: Meeting Notes</a></li>
+<li><a href="notes/2024-01-04_Product_Committee_Notes.pdf">January 4th, 2024: Meeting Notes</a></li>
+</ul>
+<h4 id="2023">2023</h4>
+<ul>
+<li><a href="notes/2023-12-07_Product_Committee_Notes.pdf">December 7th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-11-02_Product_Committee_Notes.pdf">November 2nd, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-10-05_Product_Committee_Notes.pdf">October 5th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-09-07_Product_Committee_Notes.pdf">September 7th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-08-03_Product_Committee_Notes.pdf">August 3rd, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-07-06_Product_Committee_Notes.pdf">July 6th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-06-01_Product_Committee_Notes.pdf">June 1st, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-05-04_Product_Committee_Notes.pdf">May 4th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-04-06_Product_Committee_Notes.pdf">April 6th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-03-02_Product_Committee_Notes.pdf">March 2nd, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-02-14_Product_Committee_Notes.pdf">February 14th, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-02-02_Product_Committee_Notes.pdf">February 2nd, 2023: Meeting Notes</a></li>
+<li><a href="notes/2023-01-05_Product_Committee_Notes.pdf">January 5th, 2023: Meeting Notes</a></li>
+</ul>
+<h4 id="2022">2022</h4>
+<ul>
+<li>No formal meeting in December 2022</li>
+<li><a href="notes/2022-11-03_Product_Committee_Notes.pdf">November 3rd, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-10-17_Product_Committee_Notes.pdf">October 17th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-10-06_Product_Committee_Notes.pdf">October 6th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-09-08_Product_Committee_Notes.pdf">September 8th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-08-04_Product_Committee_Notes.pdf">August 4th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-07-07_Product_Committee_Notes.pdf">July 7th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-06-02_Product_Committee_Notes.pdf">June 2nd, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-05-05_Product_Committee_Notes.pdf">May 5th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-04-07_Product_Committee_Notes.pdf">April 7th, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-03-03_Product_Committee_Notes.pdf">March 3rd, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-02-03_Product_Committee_Notes.pdf">February 3rd, 2022: Meeting Notes</a></li>
+<li><a href="notes/2022-01-06_Product_Committee_Notes.pdf">January 6th, 2022: Meeting Notes</a></li>
+</ul>
+<h4 id="2021">2021</h4>
+<ul>
+<li><a href="notes/2021-12-02_Product_Committee_Notes.pdf">December 2nd, 2021: Meeting Notes</a></li>
+<li>No formal meeting in November 2021</li>
+<li><a href="notes/2021-10-07_Product_Committee_Notes.pdf">October 7th, 2021: Meeting Notes</a></li>
+<li>No formal meeting in September 2021</li>
+<li>No formal meeting in August 2021</li>
+<li>No formal meeting in July 2021</li>
+<li>No formal meeting in June 2021</li>
+<li><a href="notes/2021-05-06_Product_Committee_Notes.pdf">May 6th, 2021: Meeting Notes</a></li>
+<li><a href="notes/2021-04-01_Product_Committee_Notes.pdf">April 1st, 2021: Meeting Notes</a></li>
+<li><a href="notes/2021-03-11_Product_Committee_Notes.pdf">March 11th, 2021: Meeting Notes</a></li>
+<li><a href="notes/2021-02-04_Product_Committee_Notes.pdf">February 4th, 2021: Meeting Notes</a></li>
+<li><a href="notes/2021-01-07_Product_Committee_Notes.pdf">January 7th, 2021: Meeting Notes</a></li>
+</ul>
+<h4 id="2020">2020</h4>
+<ul>
+<li><a href="notes/2020-12-03_Product_Committee_Notes.pdf">December 3rd, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-11-05_Product_Committee_Notes.pdf">November 5th, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-10-01_Product_Committee_Notes.pdf">October 1st, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-09-03_Product_Committee_Notes.pdf">September 3rd, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-08-06_Product_Committee_Notes.pdf">August 6th, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-07-02_Product_Committee_Notes.pdf">July 2nd, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-06-04_Product_Committee_Notes.pdf">June 4th, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-05-07_Product_Committee_Notes.pdf">May 7th, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-04-02_Product_Committee_Notes.pdf">April 2nd, 2020: Meeting Notes</a></li>
+<li>No formal meeting in March 2020</li>
+<li><a href="notes/2020-02-06_Product_Committee_Notes.pdf">February 6th, 2020: Meeting Notes</a></li>
+<li><a href="notes/2020-01-09_Product_Committee_Notes.pdf">January 9th, 2020: Meeting Notes</a></li>
+</ul>
+<h4 id="2019">2019</h4>
+<ul>
+<li>No formal meeting in December 2019</li>
+<li><a href="notes/2019-11-14_Product_Committee_Notes.pdf">November 14th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-10-03_Product_Committee_Notes.pdf">October 3rd, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-09-05_Product_Committee_Notes.pdf">September 5th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-08-08_Product_Committee_Notes.pdf">August 8th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-07-11_Product_Committee_Notes.pdf">July 11th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-06-07_Product_Committee_Notes.pdf">June 7th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-05-02_Product_Committee_Notes.pdf">May 2nd, 2019: Meeting Notes</a></li>
+<li>No formal meeting in April 2019</li>
+<li><a href="notes/2019-03-07_Product_Committee_Notes.pdf">March 7th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-02-07_Product_Committee_Notes.pdf">February 7th, 2019: Meeting Notes</a></li>
+<li><a href="notes/2019-01-03_Product_Committee_Notes.pdf">January 3rd, 2019: Meeting Notes</a></li>
+</ul>
+<h4 id="2018">2018</h4>
+<ul>
+<li><a href="notes/2018-12-06_Product_Committee_Notes.pdf">December 6th, 2018: Meeting Notes</a></li>
+<li><a href="notes/2018-11-01_Product_Committee_Notes.pdf">November 1st, 2018: Meeting Notes</a></li>
+<li><a href="notes/2018-10-04_Product_Committee_Notes.pdf">October 4th, 2018: Meeting Notes</a></li>
+<li><a href="notes/2018-09-06_Product_Committee_Notes.pdf">September 6th, 2018: Meeting Notes</a></li>
+<li>No formal meeting in August 2018</li>
+<li><a href="notes/2018-07-05_Product_Committee_Notes.pdf">July 5th, 2018: Meeting Notes</a></li>
+<li><a href="notes/2018-06-07_Product_Committee_Notes.pdf">June 7th, 2018: Meeting Notes</a></li>
+<li>No formal meeting in May 2018</li>
+<li><a href="notes/2018-04-05_Product_Committee_Notes.pdf">April 5th, 2018: Meeting Notes</a></li>
+<li><a href="notes/2018-03-14_Product_Committee_Notes.pdf">March 14th, 2018: Meeting Notes</a></li>
+<li>No formal meeting in February 2018</li>
+<li><a href="notes/2018-01-04_Product_Committee_Notes.pdf">January 4th, 2018: Meeting Notes</a></li>
+</ul>
+<h4 id="2017">2017</h4>
+<ul>
+<li><a href="notes/2017-12-07_Product_Committee_Notes.pdf">December 7th, 2017: Meeting Notes</a></li>
+<li>No formal meeting in November 2017</li>
+<li><a href="notes/2017-10-12_Product_Committee_Notes.pdf">October 12th, 2017: Meeting Notes</a></li>
+<li>No formal meeting in September 2017</li>
+<li><a href="notes/2017-08-03_Product_Committee_Notes.pdf">August 3rd, 2017: Meeting Notes</a></li>
+<li><a href="notes/2017-07-06_Product_Committee_Notes.pdf">July 6th, 2017: Meeting Notes</a></li>
+<li><a href="notes/2017-06-01_Product_Committee_Notes.pdf">June 1st, 2017: Meeting Notes</a></li>
+<li>No formal meeting in May 2017</li>
+<li><a href="notes/2017-04-13_Product_Committee_Notes.pdf">April 13th, 2017: Meeting Notes</a></li>
+<li><a href="notes/2017-03-21_Product_Committee_Notes.pdf">March 21st, 2017: Meeting Notes</a></li>
+</ul>
+<h2 id="members">Members</h2>
+<ul>
+<li>Jeff Bartig</li>
+<li>Yan Berthier</li>
+<li>Jack Carrozzo - Chair</li>
+<li>Maximiliano Estudies</li>
+<li>Matt Griswold - Vice Chair</li>
+<li>Peter Helmenstine</li>
+<li>Paul Hoogsteder</li>
+<li>Stephen McManus</li>
+<li>Arnold Nipper</li>
+<li>Terry Sweetser</li>
+<li>Leo Vegoda - Product Manager</li>
+</ul>
+<h2 id="board-liaison">Board Liaison</h2>
+<ul>
+<li>Alexandre Corso</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.facebook.com/peeringdb" target="_blank" rel="noopener" title="www.facebook.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256c0 120 82.7 220.8 194.2 248.5V334.2h-52.8V256h52.8v-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287v175.9C413.8 494.8 512 386.9 512 256"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/peeringdb/peeringdb/issues" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/company/peeringdb" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://twitter.com/PeeringDB" target="_blank" rel="noopener" title="twitter.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.youtube.com/channel/UCOrYWUg-dbL9UTFV_Lry6Wg" target="_blank" rel="noopener" title="www.youtube.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://docs.peeringdb.com/feed.xml" target="_blank" rel="noopener" title="PeeringDB Blog RSS feed" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M64 32C28.7 32 0 60.7 0 96v320c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64zm32 104c0-13.3 10.7-24 24-24 137 0 248 111 248 248 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-110.5-89.5-200-200-200-13.3 0-24-10.7-24-24m0 96c0-13.3 10.7-24 24-24 83.9 0 152 68.1 152 152 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-57.4-46.6-104-104-104-13.3 0-24-10.7-24-24m0 120a32 32 0 1 1 64 0 32 32 0 1 1-64 0"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.tabs","navigation.top","search.highlight","content.code.copy"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+    
+  </body>
+</html>

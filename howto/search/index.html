@@ -1,0 +1,1784 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.peeringdb.com/howto/search/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>HOWTO: Get Started with Search in PeeringDB - PeeringDB Docs</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/peeringdb.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-14LRNCMV44"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-14LRNCMV44",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-14LRNCMV44",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  <link rel="alternate" type="application/rss+xml" title="PeeringDB Blog" href="https://docs.peeringdb.com/feed.xml">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="PeeringDB Docs" class="md-header__button md-logo" aria-label="PeeringDB Docs" data-md-component="logo">
+      
+  <img src="../../img/pdb-logo-coloured.svg" alt="PeeringDB Docs">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PeeringDB Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              HOWTO: Get Started with Search in PeeringDB
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../gov/" class="md-tabs__link">
+        
+  
+  Governance
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../committee/admin/" class="md-tabs__link">
+          
+  
+  Committees & Task Forces
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../release_notes/" class="md-tabs__link">
+          
+  
+  Technical
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../howtos/" class="md-tabs__link">
+        
+  
+  HOWTOs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../faq/" class="md-tabs__link">
+        
+  
+  FAQs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../blogs/" class="md-tabs__link">
+        
+  
+  Blogs
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="PeeringDB Docs" class="md-nav__button md-logo" aria-label="PeeringDB Docs" data-md-component="logo">
+      
+  <img src="../../img/pdb-logo-coloured.svg" alt="PeeringDB Docs">
+
+    </a>
+    PeeringDB Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  About
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Governance
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Committees & Task Forces
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Committees & Task Forces
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../committee/admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Admin Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../committee/operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operations Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../committee/outreach/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Outreach Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../committee/product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Product Committee
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../taskforce/dataownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data Ownership Task Force
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Technical
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Technical
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release_notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Release Notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api_specs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  API Specs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api_v3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  API v3 (draft)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ix-f-json-import-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  IX-F JSON
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oauth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OAuth
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../translation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Translations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/peeringdb/peeringdb/tree/master/docs" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Developer Documentation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../howtos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  HOWTOs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Blogs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-to-peeringdb" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Introduction to PeeringDB
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-use-peeringdb-to-search-for-networks-exchange-and-data-centers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why use PeeringDB to search for networks, exchange and data centers?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-search-for-campuses-carriers-exchanges-facilities-and-networks-in-peeringdb" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to search for campuses, carriers, exchanges, facilities and networks in PeeringDB
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How to search for campuses, carriers, exchanges, facilities and networks in PeeringDB">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#place-name-normalization" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Place name normalization
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#networks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Networks
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Networks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#name-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Name search
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#asn-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ASN search
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exchanges" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Exchanges
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#facilities" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Facilities
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-search-for-your-own-organization" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to search for your own organization
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-use-the-search-in-peeringdb-extension" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to use the search in PeeringDB extension
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-search-based-on-a-partial-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to search based on a partial name
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-an-advanced-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What is an advanced search?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#geographic-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Geographic search
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Geographic search">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-search-for-a-campus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to search for a campus
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-search-for-facilities-within-a-given-radius" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to search for facilities within a given radius
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#querying-with-the-peeringdb-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Querying with the PeeringDB API
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-an-api-query-from-a-web-query" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Get an API query from a web query
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#object-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Object types
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Object types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Basic objects
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#derived-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Derived objects
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Authentication
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#making-a-request" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Making a request
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Operations
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Operations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#single-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Single object
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nested-sets-and-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Nested sets and objects
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#multiple-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Multiple objects
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#real-world-use-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Real world use cases
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-do-i-query-by-asn" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How do I query by ASN?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-do-i-query-for-an-ixs-in-a-particular-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How do I query for an IXs in a particular state?
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How do I query for an IXs in a particular state?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#using-curl" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using curl
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using Python
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-jq" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using jq
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-an-online-converter" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using an online converter
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-get-all-the-objects-owned-by-httpswwwpeeringdbcomnet961-and-convert-the-data-to-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to get all the objects owned by https://www.peeringdb.com/net/961 and convert the data to CSV?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#i-want-the-list-of-networks-and-their-type-peering-at-mice-in-minneapolis" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        I want the list of networks and their 'type' peering at MICE in Minneapolis.
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-find-all-the-exchanges-where-my-organization-has-a-presence" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How to find all the exchanges where my organization has a presence?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#improving-this-howto" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improving this HOWTO
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="howto-get-started-with-search-in-peeringdb">HOWTO: Get Started with Search in PeeringDB</h1>
+<h2 id="introduction-to-peeringdb">Introduction to PeeringDB</h2>
+<p>PeeringDB is a publicly available network database that is the go-to location for interconnection data. The database facilitates global network connections at Internet Exchange Points (IXPs), data centers, and other interconnection facilities, and it serves as a starting point for interconnection decisions.</p>
+<p>This online database is a non-profit, community-driven effort that encourages the exchange of Peering-related information and is totally managed and maintained by volunteers. It's a tool for the Internet's growth and enhancement.</p>
+<h2 id="why-use-peeringdb-to-search-for-networks-exchange-and-data-centers">Why use PeeringDB to search for networks, exchange and data centers?</h2>
+<p>About a third of networks (Autonomous Systems) use PeeringDB to share information about how they interconnect. You can use PeeringDB to find information about other networks, exchanges, and more. You make your services easier to find when you contribute your data to PeeringDB.</p>
+<p>You don't need an account to use the basic search functionality. But if you want to access private contact information and use advanced search features, like radius search, you'll need to sign up for an account.</p>
+<h2 id="how-to-search-for-campuses-carriers-exchanges-facilities-and-networks-in-peeringdb">How to search for campuses, carriers, exchanges, facilities and networks in PeeringDB</h2>
+<p>There is a s simple search box on the <a href="https://www.peeringdb.com/">front page</a> of PeeringDB. You can use it to search for campuses, carriers, exchanges, facilities and networks listed in PeeringDB by simply entering the name you want. Let’s demonstrate with some examples to see how this works.</p>
+<h3 id="place-name-normalization">Place name normalization</h3>
+<p>PeeringDB normalizes place names at the presentation layer. For example, München will always be normalized to Munich in search output. This ensures that users can get all the results for Munich in a single search. Users can search using multiple names. As long as the name selected is well known, the search will be centered on the correct place.</p>
+<p><img alt="Search for Tokyo using Japanese spelling" src="../images/search_in_local_language.png" /></p>
+<h3 id="networks">Networks</h3>
+<p>For this example, we have this network <strong>KENET</strong> which is a non-profit operator for education and research and we want to search for it on PeeringDB.  There are two ways to search for networks in PeeringDB:</p>
+<h4 id="name-search">Name search</h4>
+<p>You can search for networks by using the name of the networks by:<br />
+- Entering the name of the network as seen below<br />
+- From the search result, under the Networks section, locate the network you have searched<br />
+- It would be visible if it is in the PeeringDB database</p>
+<p><img alt="name-search" src="../images/name-search.png" /></p>
+<h4 id="asn-search">ASN search</h4>
+<p>You can search for networks using their ASN by:<br />
+- Entering the name of the network as seen below, for the example below the ASN is (36914)<br />
+- From the search result, under the Networks section, locate the network you have searched</p>
+<p><img alt="asn-search" src="../images/asn-search.png" /></p>
+<p><strong>Note</strong>: Either of the two methods will get the same search results.</p>
+<h3 id="exchanges">Exchanges</h3>
+<p>For this example, let’s consider this exchange <strong>UNY-IX</strong> which is an open Internet exchange located in Universitas Negeri Yogyakarta.<br />
+ To search for an exchange:<br />
+- Enter the name of the exchange as shown below<br />
+- From the search result, under the exchanges section, locate the exchange you have searched</p>
+<p><img alt="exchange-search" src="../images/exchange-search.png" /></p>
+<h3 id="facilities">Facilities</h3>
+<p>Data centers are also referred to as facilities. For this example, let’s consider this university <strong>University of Oslo</strong> which is an institution in Oslo.<br />
+To search for a facility:<br />
+- Enter the name of the data center or facility as shown below<br />
+- From the search result, under the facilities section, locate the facility or data center you have searched</p>
+<p><img alt="facilites-search" src="../images/facilites-search.png" /></p>
+<p>You can also search on a map, using our <a href="https://www.peeringdb.com/export/kmz/">.KMZ download</a>. You can either download it and load it into a GIS application or add it as a network location. Whichever you choose, you then search the map for names or by dragging it around. GIS applications often let you show PeeringDB data with other datasets, enabling a simple, visual, integrated analysis.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6DicZPMXZ5E?si=8SLtGCgtAyFSFEmU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<h2 id="how-to-search-for-your-own-organization">How to search for your own organization</h2>
+<p>If your organization already uses PeeringDB, when you are logged in to the website you can always find your own information using the <code>self</code> search. If you are not logged in, these links will take you to some PeeringDB examples objects.</p>
+<ul>
+<li><a href="https://www.peeringdb.com/org/self">Organization</a></li>
+<li><a href="https://www.peeringdb.com/campus/self">Campus</a></li>
+<li><a href="https://www.peeringdb.com/carrier/self">Carrier</a></li>
+<li><a href="https://www.peeringdb.com/fac/self">Facility</a></li>
+<li><a href="https://www.peeringdb.com/ix/self">Internet Exchange Point</a></li>
+<li><a href="https://www.peeringdb.com/net/self">Network</a></li>
+</ul>
+<p>The <code>self</code> identifier also works for queries made using our API. We encourage the use of <a href="https://docs.peeringdb.com/howto/authenticate/">multi-factor authentication</a>. This means using an API Key instead of basic authentication for API queries.</p>
+<h2 id="how-to-use-the-search-in-peeringdb-extension">How to use the search in PeeringDB extension</h2>
+<p>The PeeringDB search extension is a free to use Google Chrome extension with which you can use to search for ASNs, networks, and exchanges in PeeringDB.</p>
+<p><img alt="search-extension" src="../images/search-extension.png" /></p>
+<p>To get started, go to the <a href="https://chrome.google.com/webstore/detail/search-in-peeringdb/aogffgldgfjelpadabfbcngmndbceiad/related?hl=en">Chrome Web Store</a> and download the extension, then enable it and add it to your extension bar. There are two ways to use the extension once it has been enabled:</p>
+<ul>
+<li><strong>Using the Extension Bar Icon</strong>: Click the icon and type your search term into the box. The search will open in a new tab with the search result.</li>
+</ul>
+<p><img alt="extension-search-bar" src="../images/extension-bar-icon.png" /></p>
+<p>Below is the result:</p>
+<p><img alt="extension-search-bar-result" src="../images/extension-bar-icon-result.png" /></p>
+<ul>
+<li><strong>Using the Context Menu</strong>: Right-click on any text on a page and select "Search in PeeringDB". The search will open in a new tab with the search result.</li>
+</ul>
+<p><img alt="extension-context-menu" src="../images/context-menu.png" /></p>
+<p>Below is the result:</p>
+<p><img alt="extension-context-menu-result" src="../images/context-menu-result.png" /></p>
+<p>If the query or highlighted text contains a number, the extension will attempt to find an ASN.</p>
+<h2 id="how-to-search-based-on-a-partial-name">How to search based on a partial name</h2>
+<p>You can search based on a partial name. When an organization, network, facility or exchange name has two parts, you can search for just the first or second part and then select from all the organizations that share that name. This makes it easier to find the organization you want. This can also be helpful in a situation where you can not remember the name of the organization in full.</p>
+<p>In the example below, we want to search for “internet archive”. We will search for it with a single part and not with the full name. In the search box, input “archive''. This brings out a search result that have similar parts in their names.</p>
+<p><img alt="partial-name-search" src="../images/partial-name-search.png" /></p>
+<p>You can now search through the results to find the what you want.</p>
+<h2 id="what-is-an-advanced-search">What is an advanced search?</h2>
+<p>Advanced search in PeeringDB lets you explicitly filter a search location, network presence, service level and a wide range of other features. You get the results you’re looking for and can export them in structured data formats (JSON or CSV), so you can import the data into tools that will help you make decisions.</p>
+<p><strong>Note</strong>: You need to be logged in to PeeringDB in order to use some of the advanced search features, including the radius search.</p>
+<p>Let’s take a look at this example below to demonstrate how advanced search works. We are going to search for an exchange within a particular region.  On the front page of PeeringDB you will see the Advanced Search box which you can use to search for campuses, exchanges, facilities and networks that are in PeeringDB.</p>
+<p><img alt="advanced-search" src="../images/advanced-search-link.png" /></p>
+<ul>
+<li>Click on the Advanced Search link. This takes you to the advanced search landing page. The search page shows the campus, exchanges, facilities, networks, and organizations tabs.</li>
+</ul>
+<p><img alt="advanced-search" src="../images/advanced-search-interface.png" /></p>
+<ul>
+<li>Go to the Exchanges tab, in the country field select a country of your choice by scrolling through the different options.</li>
+</ul>
+<p><img alt="advanced-exchange-tab" src="../images/advanced-exchange-tab.png" /></p>
+<ul>
+<li>On the right hand side, in the Network Presence field, enter the name of the network. You can follow the example shown below and add KENET.</li>
+<li>Click on the drop down list that appears as you input the network name.</li>
+</ul>
+<p><img alt="network-name-dropdown" src="../images/network-drop-down.png" /></p>
+<ul>
+<li>Click on Search.</li>
+<li>Scroll down to view information regarding the exchange that you searched for.</li>
+<li>Click on JSON or CSV to download the information in a structured format.</li>
+</ul>
+<p><img alt="advanced-search-result" src="../images/advanced-search-result.png" /></p>
+<h2 id="geographic-search">Geographic search</h2>
+<p>As new facilities are created in our database they will be linked to geographic coordinates. PeeringDB has improved search by changing the way it records data for location in its database. You can now search for facilities with a distance radius of a chosen coordinate.</p>
+<h3 id="how-to-search-for-a-campus">How to search for a campus</h3>
+<p>You can search for a campus of facilities using the Advanced Search interface. Users can search from a country and city, and select a radius in kilometers or miles. Of course, you can achieve the same results using the API or the web interface, which means you can integrate this feature into your own tools.</p>
+<p><strong>Note</strong>: You need to be logged in to PeeringDB in order to search for a campus of facilities.</p>
+<p><img alt="advanced-search-campus-result" src="../images/advanced-search-campus-result.png" /></p>
+<h3 id="how-to-search-for-facilities-within-a-given-radius">How to search for facilities within a given radius</h3>
+<p>You can search for facilities within a given radius, using the Advanced Search interface. Users can search from a country and city, and select a radius in kilometers or miles. Of course, you can achieve the same results using the API or the web interface, which means you can integrate this feature into your own tools.</p>
+<p><strong>Note</strong>: You need to be logged in to PeeringDB in order to search for facilities within a given radius.</p>
+<ul>
+<li>Login in or register an account on PeeringDB.</li>
+<li>On the front page of PeeringDB, click on the Advanced Search link.</li>
+<li>Go to the Facilities Tab and in the city/postal field add a city or postal of your choice.</li>
+<li>In the country field select a country of your choice.</li>
+<li>In the Within Distance field  add a specified distance of your choice.</li>
+<li>On the right hand side of the page, click on search.</li>
+<li>Scroll down to view the information you searched for. The search result will bring up facilities which are in that country, city and state.</li>
+<li>You can download your information in a JSON or CSV format.</li>
+</ul>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FzOUKhJjRRg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<h2 id="querying-with-the-peeringdb-api">Querying with the PeeringDB API</h2>
+<p>Throughout this article up to this point, we have been talking on how to use PeeringDB to find information about potential peers, and then after peering has been arranged, using PeeringDB to obtain the peering details.  The PeeringDB website is very helpful in these regards, but using the website still requires a lot of manual work. It’s also possible to use the PeeringDB API to automate some parts of this. Why use the PeeringDB API? The PeeringDB API makes it easy to integrate PeeringDB in your environment.</p>
+<p>The PeeringDB database can be queried using a REST API. REST allows a client to request information from a server over HTTP or HTTPS. The server then returns the requested information in JSON format.</p>
+<h2 id="get-an-api-query-from-a-web-query">Get an API query from a web query</h2>
+<p>You can put the API query for simple and advanced searches directly into your copy buffer. Just click on the "Copy Query" button. It will present you with a screen that lets you choose that query formatted for <code>curl</code>, and a selection of programming languages.</p>
+<p>You need to replace the placeholder with your own <a href="/howto/api_keys/">API Key</a> for advanced queries. You can remove the authorization section anonymous simple queries. Note that anonymous users get a <a href="/work_within_peeringdbs_query_limits/">lower query limit</a>.</p>
+<p><img alt="Put an API query in your copy buffer" src="../images/copy_API_query.png" /></p>
+<p><img alt="Advanced Search copy API query" src="../images/advanced_search_copy_api_query.png" /></p>
+<h2 id="object-types">Object types</h2>
+<p>Each object has an associated shorthand tag you can use. Object types are not case sensitive and the output is an array.<br />
+For example: <a href="https://www.peeringdb.com/api/OBJ">https://www.peeringdb.com/api/OBJ</a>. The endpoint is: <code>/api/OBJ</code>.</p>
+<p>Below are the categories of objects types (OBJ) in PeeringDB:<br />
+- <strong>Basic Objects</strong>: org, fac, ix, net, poc<br />
+- <strong>Derived Objects</strong>: ixlan, ixpfx, netixlan, netfac</p>
+<h3 id="basic-objects">Basic objects</h3>
+<p>Below is a description of what each of the object types mean and what information they return</p>
+<ul>
+<li><strong>org</strong>: Root object for fac, ix, net, this holds information about an organization.</li>
+<li><strong>fac</strong>: Describes a facility / colocation record, more useful information are in derived records netfac.</li>
+<li><strong>ix</strong>: Describes an exchange, more useful information are in derived records ixlan, ixpfx and netixlan.</li>
+<li><strong>net</strong>: Describes a network / ASN, more useful information are in netfac and netixlan.</li>
+<li><strong>poc</strong>: Describes various role accounts (point of contact), this is currently only for net objects.</li>
+<li><strong>as_set</strong>: Array of all AS-SETs corresponding to a network / ASN, this was introduced recently.</li>
+</ul>
+<h3 id="derived-objects">Derived objects</h3>
+<p>Below is a description of what each of the object types mean and what information they return.</p>
+<ul>
+<li><strong>Ixlan</strong>: Describes the LAN of an ix, one ix may have multiple ixlan. This feature may go away in PeeringDB 3.0.</li>
+<li><strong>ixpfx</strong>: Describes the IP range (IPv4 and IPv6) for an ixlan, one ixlan may have multiple ixpfx.</li>
+<li><strong>netixlan</strong>: Describes the presence of a network at an exchange.</li>
+<li><strong>netfac</strong>: Describes the presence of a network at a facility.</li>
+</ul>
+<h2 id="authentication">Authentication</h2>
+<p>Authentication is uses <a href="/howto/api_keys/">API Keys</a>.</p>
+<p>People who are accessing the API as a guest do not need any authentication. For example:</p>
+<p><code>curl -sG https://www.peeringdb.com/api/net/961</code></p>
+<p><strong>Note</strong>: Access to contact information may be restricted if you are using the API as a guest without authentication. API usage is subject to <a href="/work_within_peeringdbs_query_limits/">query limits</a> and these are set at a lower threshold for unauthenticated users.</p>
+<h2 id="making-a-request">Making a request</h2>
+<p>When making a request, the URL base is added with <code>/api/</code>, followed by the object type and, if applicable, the object primary key (if applicable).  For example:<code>https://www.peeringdb.com/api/OBJ/id</code>.</p>
+<p>If you want to select the output format, either use the Accept: HTTP header or use the extension type parameter:<br />
+- Accept Header: <code>Accept: application/json</code><br />
+- Extension type:<code>https://www.peeringdb.com/api/network/42.json</code></p>
+<h2 id="operations">Operations</h2>
+<p>Using the GET operation you can retrieve information from the PeeringDB database. You can retrieve both a single object and multiple objects in an array. Let’s look at each of them individually.</p>
+<h3 id="single-object">Single object</h3>
+<p>To retrieve a single object you need to use this URL:<code>https://www.peeringdb.com/api/OBJ/ID</code> with this endpoint GET: <code>/api/OBJ/id</code>. The ID is a unique identifier and should be added to the URL when retrieving a single object. Let’s look at an example:<br />
+- HTTP:<code>GET /api/OBJ/38</code> where 38 is the ID<br />
+- curl: <code>curl -H "Accept: application/json" -X GET https://&lt;username&gt;:&lt;password&gt;@www.peeringdb.com/api/OBJ/38</code></p>
+<p>There are optional parameters you can add to your URL:<br />
+- <strong>str</strong>: which retrieves a comma separated list of field names - only matching fields will be returned in the data<br />
+- <strong>int</strong>: which retrieves two nested sets and objects</p>
+<h3 id="nested-sets-and-objects">Nested sets and objects</h3>
+<p>A nested set or object is any field ending in the suffix: set. For example: net_set will hold network objects. The naming schema of the field will always tell you which type of object the set is holding and will correspond with the object's endpoint on the API <code>&lt;object_type&gt;_set</code>. So a set called <code>net_set</code> will hold network objects (API endpoint /net).</p>
+<p><strong>Note</strong>: unlike GET multiple, <code>depth</code> here will also expand single relationships in addition to sets. So <code>net_id</code> would get expanded into a network object.</p>
+<p><strong>Unexpanded</strong><br />
+<div class="highlight"><pre><span></span><code>{
+  ...
+  "net_id" : 1
+}
+</code></pre></div></p>
+<p><strong>Expanded</strong><br />
+<div class="highlight"><pre><span></span><code>{
+  ...
+  "net_id" : 1
+  "net" : {
+     ... network object ...
+  }
+}
+</code></pre></div></p>
+<p><strong>Depth</strong><br />
+- 0: don't expand anything (default)<br />
+- 1: expand all first level sets to ids<br />
+- 2: expand all first level sets to objects</p>
+<h3 id="multiple-objects">Multiple objects</h3>
+<p>To retrieve a single object you need to use this URL: <code>https://www.peeringdb.com/api/OBJ/</code> with this endpoint GET: <code>/api/OBJ/</code>. Let’s look at an example:<br />
+- HTTP: <code>GET /api/OBJ/</code> which is the endpoint<br />
+- curl: <code>curl -H "Authorization: api-key $YOUR_API_KEY" "https://www.peeringdb.com/api/OBJ""</code></p>
+<p>There are optional parameters you can add to your URL:<br />
+- <strong>limit</strong>: int limits rows in the result set<br />
+- <strong>skip</strong>: int skips n rows in the result set<br />
+- <strong>depth</strong>: int nested sets will be loaded (slow)<br />
+- <strong>fields</strong>: str comma separated list of field names - only matching fields will be returned in the data<br />
+- <strong>since</strong>: int retrieve all objects updated since specified time (unix timestamp, seconds)<br />
+- <strong>[field_name]</strong>: int|string queries for fields with matching value</p>
+<h2 id="real-world-use-cases">Real world use cases</h2>
+<p>We will show you different use cases on how to use the PeeringDB API.</p>
+<h2 id="how-do-i-query-by-asn">How do I query by ASN?</h2>
+<p>To query for an ASN using the PeeringDB API, you will need to use this URL: GET <code>https://www.peeringdb.com/api/net?asn=42</code>, where <code>asn=42</code> is the query parameter.</p>
+<h2 id="how-do-i-query-for-an-ixs-in-a-particular-state">How do I query for an IXs in a particular state?</h2>
+<p>To query for IXs based in a state (in countries with a state system), you will need to use a URL like this: GET <code>https://www.peeringdb.com/api/ixfac?fac__state=NSW</code>, where <code>fac__state</code> tells the API to look at the state field in the facility record and <code>NSW</code> is the normalized code for the state. In this example, NSW is the Australian state of New South Wales.</p>
+<p>Similarly, <code>https://www.peeringdb.com/api/ixfac?fac__state=NV</code> gets IXs in facilities in the US state of Nevada.</p>
+<h3 id="using-curl">Using curl</h3>
+<p>Use this curl example to get this specific network. Copy and paste the following to your command line interface: <code>curl GET https://www.peeringdb.com/api/net?asn=42</code>.</p>
+<h3 id="using-python">Using Python</h3>
+<p>To make use of this Python code, first, you’ll have to first install <a href="https://www.python.org/downloads/">Python</a> if you don’t have it installed. Then, install <a href="https://pip.pypa.io/en/stable/cli/pip_install/">pip</a> and <a href="https://docs.python-requests.org/en/latest/user/install/">requests</a>. After that create a Python file and copy and paste the following code.</p>
+<div class="highlight"><pre><span></span><code>import requests
+r = requests.get('https://www.peeringdb.com/api/net?asn=42')
+print(r.text)
+
+with open('output.csv', 'w+') as f:
+    f.write(r.text)
+</code></pre></div>
+<p>From the above code, we make a request to the API using the request module and print out the response which would be in a JSON format. However, reading a JSON file can be quite hectic and tasking so we convert the JSON file to a CSV file. Our CSV file will open in output.csv.</p>
+<h3 id="using-jq">Using jq</h3>
+<p>You can use jq to make a request to your API and get your output in a CSV format.  First, you need to install <a href="https://stedolan.github.io/jq/download/">Jq</a>.  Next, we use this curl command to prepare our JSON file. Change to a directory and copy and paste this code on your terminal: <code>curl https://www.peeringdb.com/api/net?asn=42 &gt; test.json</code>.</p>
+<p>This creates a new file named test.json.  To convert the JSON input file to the CSV format, copy and paste the following command: <code>jq -r '(.data[0] | keys_unsorted), (.data[] | to_entries | map(.value))|@csv' test.json</code></p>
+<h3 id="using-an-online-converter">Using an online converter</h3>
+<p>Alternatively you can use an online tool such as <a href="https://www.convertcsv.com/json-to-csv.htm">https://www.convertcsv.com/json-to-csv.htm</a> to convert the raw JSON file to CSV.</p>
+<p><strong>Note</strong>: For the purpose of this article we will focus on the curl method but you can conveniently try out the other proposed methods.</p>
+<h2 id="how-to-get-all-the-objects-owned-by-httpswwwpeeringdbcomnet961-and-convert-the-data-to-csv">How to get all the objects owned by <a href="https://www.peeringdb.com/net/961">https://www.peeringdb.com/net/961</a> and convert the data to CSV?</h2>
+<p>To get all the objects owned by this https://www.peeringdb.com/net/961 using the PeeringDB API. Copy and paste the following to your command line interface: <code>curl GET https://www.peeringdb.com/net/961</code>.</p>
+<h2 id="i-want-the-list-of-networks-and-their-type-peering-at-mice-in-minneapolis">I want the list of networks and their 'type' peering at MICE in Minneapolis.</h2>
+<p>To get the list of networks and their type peering at Mice in Minneapolis, copy and paste the following command in your terminal: <code>curl -s -X GET https://www.peeringdb.com/api/net?ix=446&amp;__in=Minneapolis | jq '.data[]</code>.</p>
+<h2 id="how-to-find-all-the-exchanges-where-my-organization-has-a-presence">How to find all the exchanges where my organization has a presence?</h2>
+<p>Use this curl example. Copy and paste the following to your command line interface: <code>curl -s -X GET https://www.peeringdb.com/api/netixlan\?ixlan_id=62 | jq '.data[]'</code>.</p>
+<h2 id="improving-this-howto">Improving this HOWTO</h2>
+<p>Please let us know how we could improve this article. Send a mail to the <a href="mailto:outreachcom@lists.peeringdb.com">Outreach Committee</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.facebook.com/peeringdb" target="_blank" rel="noopener" title="www.facebook.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256c0 120 82.7 220.8 194.2 248.5V334.2h-52.8V256h52.8v-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287v175.9C413.8 494.8 512 386.9 512 256"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/peeringdb/peeringdb/issues" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/company/peeringdb" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://twitter.com/PeeringDB" target="_blank" rel="noopener" title="twitter.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.youtube.com/channel/UCOrYWUg-dbL9UTFV_Lry6Wg" target="_blank" rel="noopener" title="www.youtube.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://docs.peeringdb.com/feed.xml" target="_blank" rel="noopener" title="PeeringDB Blog RSS feed" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M64 32C28.7 32 0 60.7 0 96v320c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64zm32 104c0-13.3 10.7-24 24-24 137 0 248 111 248 248 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-110.5-89.5-200-200-200-13.3 0-24-10.7-24-24m0 96c0-13.3 10.7-24 24-24 83.9 0 152 68.1 152 152 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-57.4-46.6-104-104-104-13.3 0-24-10.7-24-24m0 120a32 32 0 1 1 64 0 32 32 0 1 1-64 0"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.tabs","navigation.top","search.highlight","content.code.copy"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+    
+  </body>
+</html>
